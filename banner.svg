@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="MVUnlock: the MV combiner now unlocks at level 6 instead of level 8, together with the MV source and MV switchgear">
+  <rect width="960" height="360" rx="16" fill="#101624"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#e8eefc">
+    <text x="480" y="66" font-size="40" font-weight="700">MVUnlock</text>
+    <text x="480" y="98" font-size="18" fill="#9fb0d0">DataCenter Tycoon mod: MV gear unlocks with its power source</text>
+
+    <g stroke="#f5b83d" stroke-width="6" fill="none"><path d="M270 210H375M585 210H690"/></g>
+
+    <g fill="#1b2438" stroke="#3a4a70" stroke-width="2">
+      <rect x="60" y="150" width="210" height="120" rx="12"/>
+      <rect x="375" y="150" width="210" height="120" rx="12" stroke="#4ade80" stroke-width="3"/>
+      <rect x="690" y="150" width="210" height="120" rx="12"/>
+    </g>
+
+    <g font-size="21" font-weight="600">
+      <text x="165" y="196">MV source</text>
+      <text x="480" y="196">MV combiner</text>
+      <text x="795" y="196">MV switchgear</text>
+    </g>
+    <g font-size="20">
+      <text x="165" y="240">Level 6</text>
+      <text x="480" y="240"><tspan fill="#7d8aa8" text-decoration="line-through">Level 8</tspan><tspan fill="#4ade80" font-weight="700" dx="14">Level 6</tspan></text>
+      <text x="795" y="240">Level 6</text>
+    </g>
+    <text x="480" y="325" font-size="15" fill="#7d8aa8">Unofficial fan mod. Levels as seen on game build 27475435.</text>
+  </g>
+</svg>

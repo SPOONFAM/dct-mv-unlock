@@ -1,5 +1,7 @@
 # MVUnlock
 
+![MVUnlock: the MV combiner now unlocks at level 6 instead of 8](banner.svg)
+
 A mod for DataCenter Tycoon. The MV combiner and MV switchgear (MV splitter) unlock at the same company level as the first machine that produces medium voltage (gas turbine or substation). It only ever unlocks them earlier.
 
 In testing, this moved the MV combiner from level 8 to level 6. The MV switchgear was already at 6.
