@@ -1,0 +1,8 @@
+{
+  "id": "MVUnlock",
+  "name": "MV splitter and combiner unlock with the MV source",
+  "version": "0.1.0",
+  "description": "MV switchgear and MV combiner unlock at the level of the first MV source (gas turbine or substation).",
+  "min_modkit": "0.8.3",
+  "multiplayer": "any"
+}
